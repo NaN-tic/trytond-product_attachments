@@ -53,3 +53,33 @@ msgstr "Nombre fichero miniatura producto"
 msgctxt "view:product.template:"
 msgid "Attachments"
 msgstr "Adjuntos"
+
+msgctxt "field:product.product,image_file_id:"
+msgid "Image File ID"
+msgstr "Identificador del archivo de imagen"
+
+msgctxt "field:product.template,image_file_id:"
+msgid "Image File ID"
+msgstr "Identificador del archivo de imagen"
+
+msgctxt "model:ir.message,text:image_size"
+msgid "Thumb \"%(file_name)s\" size is larger than \"%(size)s\"Kb"
+msgstr "El tamaño del archivo \"%(file_name)s\" supera los \"%(size)s\" kB."
+
+msgctxt "model:ir.message,text:not_file_mime"
+msgid "Not know file mime \"%(file_name)s\""
+msgstr "Se desconoce el tipo MIME del archivo \"%(file_name)s\"."
+
+msgctxt "model:ir.message,text:not_file_mime_image"
+msgid "\"%(file_name)s\" file mime is not an image (jpg, png or gif)"
+msgstr ""
+"El tipo MIME del archivo \"%(file_name)s\" no corresponde a una imagen (jpg,"
+" png o gif)."
+
+msgctxt "model:ir.message,text:not_known_mimetype"
+msgid ""
+"The mime type of filename \"%(filename)s\" is not known. Add a valid "
+"extension to the filename."
+msgstr ""
+"Se desconoce el tipo MIME del archivo \"%(filename)s\". Añada una extensión "
+"válida al nombre del archivo."
